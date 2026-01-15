@@ -1,0 +1,71 @@
+C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/alu.v {1 {vlog -work work C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/alu.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module MCPU_Alu
+
+Top level modules:
+	MCPU_Alu
+
+} {} {}} C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cputb.v {1 {vlog -work work C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cputb.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module MCPUtb
+
+Top level modules:
+	MCPUtb
+
+} {} {}} C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_tb.v {1 {vlog -work work C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_tb.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module MCPU_Heilstone_tb
+
+Top level modules:
+	MCPU_Heilstone_tb
+
+} {} {}} {C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_lsl_tb();.v} {1 {vlog -work work {C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_lsl_tb();.v}
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module MCPU_LSL_tb
+
+Top level modules:
+	MCPU_LSL_tb
+
+} {} {}} C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu.v {1 {vlog -work work C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module MCPU
+
+Top level modules:
+	MCPU
+
+} {} {}} C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/ramcontroller.v {1 {vlog -work work C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/ramcontroller.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module MCPU_RAMController
+
+Top level modules:
+	MCPU_RAMController
+
+} {} {}} C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/alutb.v {1 {vlog -work work C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/alutb.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module MCPU_Alutb
+
+Top level modules:
+	MCPU_Alutb
+
+} {} {}} C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_4977_tb.v {1 {vlog -work work C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_4977_tb.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module MCPU_Heilstone_4977_tb
+
+Top level modules:
+	MCPU_Heilstone_4977_tb
+
+} {} {}} C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_5123_tb.v {1 {vlog -work work C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_5123_tb.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module MCPU_Heilstone_5123_tb
+
+Top level modules:
+	MCPU_Heilstone_5123_tb
+
+} {} {}} C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/registerfile.v {1 {vlog -work work C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/registerfile.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module MCPU_Registerfile
+
+Top level modules:
+	MCPU_Registerfile
+
+} {} {}}

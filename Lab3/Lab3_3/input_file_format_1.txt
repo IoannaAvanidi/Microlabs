@@ -1,0 +1,3 @@
+NOT x c
+AND d e x
+AND e z b

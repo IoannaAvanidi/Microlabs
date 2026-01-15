@@ -1,0 +1,205 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\13.0sp1
+vMCPU
+Z1 !s100 JAMiLJ@`zRklZkbW]o_Xm0
+Z2 IK:NF=a85g`S8SzKT?]:Ta2
+Z3 VgNCGUhBK^BAVSM71mTfbF3
+Z4 dC:\Users\ioann\Desktop\Lab6
+Z5 w1765226272
+Z6 8C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu.v
+Z7 FC:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu.v
+L0 1
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -reportprogress|300|-work|work|C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu.v|
+Z10 o-work work -O0
+Z11 n@m@c@p@u
+Z12 !s108 1765373685.061000
+Z13 !s107 C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vMCPU_Alu
+Z14 !s100 k120?kl:MaGF?8zzJlo`g2
+Z15 I=^XXb2aYBaQi?_UVjXIg;3
+Z16 Vo7aoRMe638XE49Tk0>EHz3
+R4
+Z17 w1765226037
+Z18 8C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/alu.v
+Z19 FC:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/alu.v
+L0 1
+R8
+r1
+31
+Z20 !s90 -reportprogress|300|-work|work|C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/alu.v|
+R10
+Z21 n@m@c@p@u_@alu
+Z22 !s108 1765373684.755000
+Z23 !s107 C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/alu.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vMCPU_Alutb
+Z24 !s100 lhVJ=SOR:iW4VgG<O8fF:2
+Z25 I[YHkdKez_;>i^[Tb:9acS3
+Z26 VT=bcXgo`mH^kNS75DQF1k3
+R4
+Z27 w1589970204
+Z28 8C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/alutb.v
+Z29 FC:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/alutb.v
+L0 1
+R8
+r1
+31
+Z30 !s90 -reportprogress|300|-work|work|C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/alutb.v|
+R10
+Z31 n@m@c@p@u_@alutb
+Z32 !s108 1765373684.922000
+Z33 !s107 C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/alutb.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vMCPU_Heilstone_4977_tb
+Z34 IJ]o:UjY_khQAl?9DYRk5>1
+Z35 V?Z5lhVJLHn`@G8DBKS73j2
+R4
+Z36 w1765373681
+Z37 8C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_4977_tb.v
+Z38 FC:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_4977_tb.v
+L0 1
+R8
+r1
+31
+Z39 !s90 -reportprogress|300|-work|work|C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_4977_tb.v|
+R10
+Z40 n@m@c@p@u_@heilstone_4977_tb
+Z41 !s100 M4eaNzI=`WR?6iXn:M[nN0
+Z42 !s108 1765373685.794000
+Z43 !s107 C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_4977_tb.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vMCPU_Heilstone_5123_tb
+Z44 !s100 alJ1hV[OZhY_bA5QYUS8P3
+Z45 IWjS<oWdhi^m3zfkOlNzcZ3
+Z46 V<E>=LeQ]4HXXehTBR4hcB1
+R4
+Z47 w1765232430
+Z48 8C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_5123_tb.v
+Z49 FC:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_5123_tb.v
+L0 1
+R8
+r1
+31
+Z50 !s90 -reportprogress|300|-work|work|C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_5123_tb.v|
+R10
+Z51 n@m@c@p@u_@heilstone_5123_tb
+!i10b 1
+!s85 0
+Z52 !s108 1765373685.950000
+Z53 !s107 C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_5123_tb.v|
+!s101 -O0
+vMCPU_Heilstone_tb
+!i10b 1
+Z54 !s100 aP>YRQ]?:AaTYJIW=E<T:2
+Z55 I?A_KdWgNRSii44I[cA^`Z0
+Z56 VK:OaBFf@dM06503XVhUHf1
+R4
+Z57 w1765230796
+Z58 8C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_tb.v
+Z59 FC:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_tb.v
+L0 1
+R8
+r1
+!s85 0
+31
+!s108 1765373686.116000
+!s107 C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_tb.v|
+Z60 !s90 -reportprogress|300|-work|work|C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_Heilstone_tb.v|
+!s101 -O0
+R10
+Z61 n@m@c@p@u_@heilstone_tb
+vMCPU_LSL_tb
+Z62 !s100 D8fL4j9o]fJM;EQURIU4T0
+Z63 I2]n0<@4IkG;Y6e`olBi2S3
+Z64 Ve3nZ8GdXdlFi7Z73Yk<H41
+R4
+Z65 w1765321780
+Z66 8C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_lsl_tb();.v
+Z67 FC:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_lsl_tb();.v
+L0 1
+R8
+r1
+31
+Z68 !s90 -reportprogress|300|-work|work|C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_lsl_tb();.v|
+R10
+Z69 n@m@c@p@u_@l@s@l_tb
+Z70 !s108 1765373685.669000
+Z71 !s107 C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cpu_lsl_tb();.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vMCPU_RAMController
+Z72 !s100 FA]LFB@Y^5EH6RVffDEFn2
+Z73 IUbjU@LYG2>Z27>JIWfLn=1
+Z74 VA7LX6N4aS>X^YNY=OLl981
+R4
+Z75 w1589815137
+Z76 8C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/ramcontroller.v
+Z77 FC:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/ramcontroller.v
+L0 1
+R8
+r1
+31
+Z78 !s90 -reportprogress|300|-work|work|C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/ramcontroller.v|
+R10
+Z79 n@m@c@p@u_@r@a@m@controller
+Z80 !s108 1765373685.372000
+Z81 !s107 C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/ramcontroller.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vMCPU_Registerfile
+Z82 !s100 i6nTOCjfCY`fbmT<?9=kI0
+Z83 I=jfT0a^lS`AFh4Elh1[Z@0
+Z84 VR;F=b29eH]@<kOeDVEElb0
+R4
+Z85 w1765360102
+Z86 8C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/registerfile.v
+Z87 FC:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/registerfile.v
+L0 1
+R8
+r1
+31
+Z88 !s90 -reportprogress|300|-work|work|C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/registerfile.v|
+R10
+Z89 n@m@c@p@u_@registerfile
+Z90 !s108 1765373685.528000
+Z91 !s107 C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/registerfile.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vMCPUtb
+Z92 !s100 O9_BFI9[^DHi4jaYK?LgZ1
+Z93 Ia<:[YliA]`U2okg@@WM;X0
+Z94 VG=M@eZKVhf@FoX^n:^;JJ2
+R4
+Z95 w1590100093
+Z96 8C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cputb.v
+Z97 FC:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cputb.v
+L0 1
+R8
+r1
+31
+Z98 !s90 -reportprogress|300|-work|work|C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cputb.v|
+R10
+Z99 n@m@c@p@utb
+Z100 !s108 1765373685.247000
+Z101 !s107 C:/Users/ioann/Desktop/Lab6/microcpu-rtl/microcpu-rtl/cputb.v|
+!i10b 1
+!s85 0
+!s101 -O0
